@@ -32,3 +32,10 @@ inventroy.pyqt
 # 참고 사항 
 PyQt5 SizePolicy: https://studyingrabbit.tistory.com/24
 PyQt5 setHorizontalHeaderLabels(): https://wikidocs.net/312789
+
+# 실행 화면
+-- login_window
+<img width="294" height="170" alt="Image" src="https://github.com/user-attachments/assets/dfc9fc17-a473-4ba8-ae60-f5b87bd3545e" />
+
+-- main_window
+<img width="791" height="619" alt="Image" src="https://github.com/user-attachments/assets/dd321bb5-13e9-4197-b25b-9c7169028933" />
