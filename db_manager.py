@@ -23,7 +23,7 @@ class DBManager:
         try:
             with conn.cursor() as cursor:
                 #1. 데이터베이스 생성
-                cursor.execute(f"CREATE DATABASE IF NOT EXISTS{self.db_name} DEFAULT CHARACTER SET utf8mb4")
+                cursor.execute(f"CREATE DATABASE IF NOT EXISTS {self.db_name} DEFAULT CHARACTER SET utf8mb4")
                 cursor.execute(f"USE {self.db_name};")
 
                 #2. 식자재 테이블 생성
@@ -69,7 +69,7 @@ class DBManager:
         conn = self.get_connection()
         try:
             with conn.cursor() as cursor:
-                sql = "INSERT INTO ingredients (material_name, category, stock_quantity) VALUEES (%s, %s, %s)"
+                sql = "INSERT INTO ingredients (material_name, category, stock_quantity) VALUES (%s, %s, %s)"
                 cursor.execute(sql, (name, category, quantity))
                 conn.commit()
         finally:
@@ -91,7 +91,7 @@ class DBManager:
         conn = self.get_connection()
         try:
             with conn.cursor() as cursor:
-                sql = "DELETE FROM ingredient WHERE material_id = %s"
+                sql = "DELETE FROM ingredients WHERE material_id = %s"
                 cursor.execute(sql, (m_id,))
             conn.commit()
         finally:
